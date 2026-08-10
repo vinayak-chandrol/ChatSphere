@@ -14,12 +14,12 @@ const Login = () => {
 
         <input type="password" placeholder="Enter your password" required/>
 
-        <div className="terms">
+        {currState === "Sign Up"?<div className="terms">
           <input type="checkbox" id="terms" required />
           <label htmlFor="terms">
             I agree to the Terms & Conditions
           </label>
-        </div>
+        </div>:null}
 
         <button type="submit">{currState === "Sign Up" ? "Sign Up" : "Login"}</button>
         
